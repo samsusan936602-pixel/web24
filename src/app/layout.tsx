@@ -28,7 +28,7 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://edgecraft.com"),
+  metadataBase: new URL("https://jamcrestllc.com"),
   title: "EdgeCraft — Preserve What You Carry | Premium EDC & Knife Maintenance",
   description:
     "Premium maintenance, storage & organization gear for knife and EDC enthusiasts. Care for the tools you carry with EdgeCraft.",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
       "Premium Maintenance, Storage & Organization Gear For Knife And EDC Enthusiasts",
     type: "website",
     siteName: "EdgeCraft",
-    url: "https://edgecraft.com",
+    url: "https://jamcrestllc.com",
     images: [
       {
         url: "/images/hero-bg.jpg",
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://edgecraft.com",
+    canonical: "https://jamcrestllc.com",
   },
 };
 

@@ -25,7 +25,7 @@ export default function TermsPage() {
           <section>
             <h2 className="font-display text-2xl text-cream mb-3">Agreement to Terms</h2>
             <p>
-              By accessing and using EdgeCraft.com ("the Site"), you agree to be bound by these Terms of Service
+              By accessing and using jamcrestllc.com ("the Site"), you agree to be bound by these Terms of Service
               ("Terms"). If you do not agree to these Terms, please do not use the Site.
             </p>
           </section>
@@ -33,7 +33,7 @@ export default function TermsPage() {
           <section>
             <h2 className="font-display text-2xl text-cream mb-3">About EdgeCraft</h2>
             <p>
-              EdgeCraft is a premium maintenance, storage, and organization brand for knife collectors and EDC
+              EdgeCraft is operated by JAM CREST LLC and is a premium maintenance, storage, and organization brand for knife collectors and EDC
               enthusiasts. We sell hobby accessories, tool maintenance supplies, and collector organization
               products. We do not sell weapons, tactical gear, or self-defense items.
             </p>
@@ -227,10 +227,11 @@ export default function TermsPage() {
           <section>
             <h2 className="font-display text-2xl text-cream mb-3">Contact</h2>
             <p>
-              EdgeCraft<br />
-              Denver, Colorado, USA<br />
-              Email: <a href="mailto:support@edgecraft.com" className="text-brass hover:text-cream transition-colors">support@edgecraft.com</a><br />
-              Phone: (303) 555-0142
+              JAM CREST LLC (EdgeCraft)<br />
+              6400 S Fiddlers Green Cir Ste 1900<br />
+              Greenwood Village, CO 80111, USA<br />
+              Email: <a href="mailto:support@jamcrestllc.com" className="text-brass hover:text-cream transition-colors">support@jamcrestllc.com</a><br />
+              Phone: (203) 529-5265
             </p>
           </section>
         </div>

@@ -5,13 +5,13 @@ export const metadata: Metadata = {
   description:
     "Frequently asked questions about orders, shipping, returns, warranty, and product care for EdgeCraft.",
   alternates: {
-    canonical: "https://edgecraft.com/faq",
+    canonical: "https://jamcrestllc.com/faq",
   },
   openGraph: {
     title: "FAQ — EdgeCraft",
     description:
       "Frequently asked questions about orders, shipping, returns, warranty, and product care.",
-    url: "https://edgecraft.com/faq",
+    url: "https://jamcrestllc.com/faq",
     type: "website",
   },
 };

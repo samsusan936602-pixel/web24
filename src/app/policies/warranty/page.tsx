@@ -58,7 +58,7 @@ export default function WarrantyPage() {
           <section>
             <h2 className="font-display text-2xl text-cream mb-3">How to File a Warranty Claim</h2>
             <ol className="space-y-2 list-decimal list-inside">
-              <li>Email <a href="mailto:warranty@edgecraft.com" className="text-brass hover:text-cream transition-colors">warranty@edgecraft.com</a> with subject line "Warranty Claim — [Order #]"</li>
+              <li>Email <a href="mailto:support@jamcrestllc.com" className="text-brass hover:text-cream transition-colors">support@jamcrestllc.com</a> with subject line "Warranty Claim — [Order #]"</li>
               <li>Include your order number, product name, and description of the defect</li>
               <li>Attach clear photos showing the defect and the product overall</li>
               <li>Receive a response within 2-3 business days with claim status and instructions</li>
@@ -113,10 +113,10 @@ export default function WarrantyPage() {
           <section>
             <h2 className="font-display text-2xl text-cream mb-3">Contact</h2>
             <p>
-              Email: <a href="mailto:warranty@edgecraft.com" className="text-brass hover:text-cream transition-colors">warranty@edgecraft.com</a><br />
-              Phone: (303) 555-0142<br />
+              Email: <a href="mailto:support@jamcrestllc.com" className="text-brass hover:text-cream transition-colors">support@jamcrestllc.com</a><br />
+              Phone: (203) 529-5265<br />
               Hours: Mon-Fri, 9 AM - 5 PM MT<br />
-              EdgeCraft, Denver, Colorado, USA
+              JAM CREST LLC, 6400 S Fiddlers Green Cir Ste 1900, Greenwood Village, CO 80111, USA
             </p>
           </section>
         </div>

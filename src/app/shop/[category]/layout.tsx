@@ -19,12 +19,12 @@ export async function generateMetadata({
     title: `${category.name} — EdgeCraft`,
     description: category.description,
     alternates: {
-      canonical: `https://edgecraft.com/shop/${category.slug}`,
+      canonical: `https://jamcrestllc.com/shop/${category.slug}`,
     },
     openGraph: {
       title: `${category.name} — EdgeCraft`,
       description: category.description,
-      url: `https://edgecraft.com/shop/${category.slug}`,
+      url: `https://jamcrestllc.com/shop/${category.slug}`,
       type: "website",
     },
   };

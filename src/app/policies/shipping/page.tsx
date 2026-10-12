@@ -174,8 +174,8 @@ export default function ShippingPage() {
           <section>
             <h2 className="font-display text-2xl text-cream mb-3">Contact</h2>
             <p>
-              Email: <a href="mailto:support@edgecraft.com" className="text-brass hover:text-cream transition-colors">support@edgecraft.com</a><br />
-              Phone: (303) 555-0142<br />
+              Email: <a href="mailto:support@jamcrestllc.com" className="text-brass hover:text-cream transition-colors">support@jamcrestllc.com</a><br />
+              Phone: (203) 529-5265<br />
               Hours: Mon-Fri, 9 AM - 5 PM MT
             </p>
           </section>

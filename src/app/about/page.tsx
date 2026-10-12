@@ -75,6 +75,19 @@ export default function AboutPage() {
             ))}
           </div>
 
+          <section className="border-t border-[#3A3A3A] pt-8 text-text-secondary leading-relaxed">
+            <h2 className="font-display text-2xl text-cream mb-4">Company Information</h2>
+            <p className="mb-4">EdgeCraft is operated by JAM CREST LLC, registered on August 14, 2026.</p>
+            <address className="not-italic">
+              JAM CREST LLC<br />
+              6400 S Fiddlers Green Cir Ste 1900<br />
+              Greenwood Village, CO 80111, USA<br />
+              Arapahoe County<br />
+              Email: <a href="mailto:support@jamcrestllc.com" className="text-brass">support@jamcrestllc.com</a><br />
+              Phone: <a href="tel:+12035295265" className="text-brass">(203) 529-5265</a>
+            </address>
+          </section>
+
           {/* CTA */}
           <div className="text-center py-12">
             <h2 className="font-display text-2xl text-cream mb-4">Ready to Care for Your Collection?</h2>

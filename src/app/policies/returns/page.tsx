@@ -78,10 +78,10 @@ export default function ReturnsPage() {
           <section>
             <h2 className="font-display text-2xl text-cream mb-3">How to Initiate a Return</h2>
             <ol className="space-y-2 list-decimal list-inside">
-              <li>Email <a href="mailto:support@edgecraft.com" className="text-brass hover:text-cream transition-colors">support@edgecraft.com</a> with your order number</li>
+              <li>Email <a href="mailto:support@jamcrestllc.com" className="text-brass hover:text-cream transition-colors">support@jamcrestllc.com</a> with your order number</li>
               <li>Receive a Return Authorization Number (RAN) within 1-2 business days</li>
               <li>Package items securely with the RAN clearly marked on the outside</li>
-              <li>Ship to: EdgeCraft Returns, PO Box 18207, Denver, CO 80218</li>
+              <li>Ship to the return address provided with your Return Authorization Number.</li>
             </ol>
           </section>
 
@@ -133,8 +133,8 @@ export default function ReturnsPage() {
           <section>
             <h2 className="font-display text-2xl text-cream mb-3">Contact</h2>
             <p>
-              Email: <a href="mailto:support@edgecraft.com" className="text-brass hover:text-cream transition-colors">support@edgecraft.com</a><br />
-              Phone: (303) 555-0142<br />
+              Email: <a href="mailto:support@jamcrestllc.com" className="text-brass hover:text-cream transition-colors">support@jamcrestllc.com</a><br />
+              Phone: (203) 529-5265<br />
               Hours: Mon-Fri, 9 AM - 5 PM MT
             </p>
           </section>

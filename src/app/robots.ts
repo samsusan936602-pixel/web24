@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/cart", "/checkout", "/account", "/login", "/register"],
     },
-    sitemap: "https://edgecraft.com/sitemap.xml",
+    sitemap: "https://jamcrestllc.com/sitemap.xml",
   };
 }

@@ -19,6 +19,7 @@
 
 # production
 /build
+/deploy/*.tar.gz
 
 # misc
 .DS_Store
@@ -45,3 +46,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local credentials and backup workspace
+/.local-preserved/
+/.backup-staging/

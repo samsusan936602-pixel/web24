@@ -20,14 +20,14 @@ export async function generateMetadata({
     description: product.shortDescription,
     keywords: product.tags,
     alternates: {
-      canonical: `https://edgecraft.com/shop/${product.category}/${product.slug}`,
+      canonical: `https://jamcrestllc.com/shop/${product.category}/${product.slug}`,
     },
     openGraph: {
       title: product.name,
       description: product.shortDescription,
-      url: `https://edgecraft.com/shop/${product.category}/${product.slug}`,
+      url: `https://jamcrestllc.com/shop/${product.category}/${product.slug}`,
       images: product.images.map((img) => ({
-        url: img.startsWith("/") ? `https://edgecraft.com${img}` : img,
+        url: img.startsWith("/") ? `https://jamcrestllc.com${img}` : img,
         alt: product.name,
       })),
       type: "website",

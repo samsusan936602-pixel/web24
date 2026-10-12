@@ -25,7 +25,7 @@ export default function PrivacyPage() {
           <section>
             <h2 className="font-display text-2xl text-cream mb-3">Introduction</h2>
             <p>
-              EdgeCraft ("we," "our," or "us") is a Colorado-based company committed to protecting your privacy.
+              JAM CREST LLC, operating the EdgeCraft website ("we," "our," or "us"), is a Colorado-based company committed to protecting your privacy.
               This Privacy Policy explains how we collect, use, disclose, and safeguard your information in
               accordance with the Colorado Privacy Act (CPA) and the California Consumer Privacy Act (CCPA).
             </p>
@@ -91,7 +91,7 @@ export default function PrivacyPage() {
               <li><strong className="text-cream">Non-discrimination:</strong> Equal service regardless of rights exercised</li>
             </ul>
             <p className="mt-3">
-              To exercise these rights, contact us at <a href="mailto:privacy@edgecraft.com" className="text-brass hover:text-cream transition-colors">privacy@edgecraft.com</a>.
+              To exercise these rights, contact us at <a href="mailto:support@jamcrestllc.com" className="text-brass hover:text-cream transition-colors">support@jamcrestllc.com</a>.
             </p>
           </section>
 
@@ -143,7 +143,7 @@ export default function PrivacyPage() {
             <h2 className="font-display text-2xl text-cream mb-3">Your Privacy Rights — How to Exercise Them</h2>
             <p>To exercise any of your rights under CPA or CCPA:</p>
             <ul className="space-y-2 list-disc list-inside mt-3">
-              <li>Email <a href="mailto:privacy@edgecraft.com" className="text-brass hover:text-cream transition-colors">privacy@edgecraft.com</a> with your request</li>
+              <li>Email <a href="mailto:support@jamcrestllc.com" className="text-brass hover:text-cream transition-colors">support@jamcrestllc.com</a> with your request</li>
               <li>Include your name, email, and order number (if applicable)</li>
               <li>We will verify your identity before processing requests</li>
               <li>We respond to all verifiable requests within <strong className="text-cream">45 days</strong> (as required by CPA/CCPA)</li>
@@ -171,7 +171,7 @@ export default function PrivacyPage() {
               Switzerland, you have additional rights under the General Data Protection Regulation (GDPR),
               including the right to data portability and the right to object to processing. Our legal basis
               for processing your data includes consent, contract performance, and legitimate interests.
-              To exercise GDPR rights, contact us at <a href="mailto:privacy@edgecraft.com" className="text-brass hover:text-cream transition-colors">privacy@edgecraft.com</a>.
+              To exercise GDPR rights, contact us at <a href="mailto:support@jamcrestllc.com" className="text-brass hover:text-cream transition-colors">support@jamcrestllc.com</a>.
             </p>
           </section>
 
@@ -196,11 +196,12 @@ export default function PrivacyPage() {
           <section>
             <h2 className="font-display text-2xl text-cream mb-3">Contact</h2>
             <p>
-              EdgeCraft<br />
-              Denver, Colorado, USA<br />
-              Email: <a href="mailto:privacy@edgecraft.com" className="text-brass hover:text-cream transition-colors">privacy@edgecraft.com</a><br />
-              Phone: (303) 555-0142<br />
-              Data Protection Officer: <a href="mailto:dpo@edgecraft.com" className="text-brass hover:text-cream transition-colors">dpo@edgecraft.com</a>
+              JAM CREST LLC (EdgeCraft)<br />
+              6400 S Fiddlers Green Cir Ste 1900<br />
+              Greenwood Village, CO 80111, USA<br />
+              Email: <a href="mailto:support@jamcrestllc.com" className="text-brass hover:text-cream transition-colors">support@jamcrestllc.com</a><br />
+              Phone: (203) 529-5265<br />
+              Data Protection Officer: <a href="mailto:support@jamcrestllc.com" className="text-brass hover:text-cream transition-colors">support@jamcrestllc.com</a>
             </p>
           </section>
         </div>

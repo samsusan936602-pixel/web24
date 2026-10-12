@@ -27,7 +27,7 @@ const faqCategories = [
       },
       {
         q: "Can I cancel or modify my order?",
-        a: "Orders can be cancelled free of charge before they ship (within 1 business day of placing the order). To cancel, email support@edgecraft.com immediately. Once an order has shipped, it must go through the standard return process.",
+        a: "Orders can be cancelled free of charge before they ship (within 1 business day of placing the order). To cancel, email support@jamcrestllc.com immediately. Once an order has shipped, it must go through the standard return process.",
       },
     ],
   },
@@ -82,7 +82,7 @@ const faqCategories = [
       },
       {
         q: "My product arrived damaged. What should I do?",
-        a: "Contact us within 48 hours of delivery at support@edgecraft.com with your order number and photos of the damage. We will arrange a replacement or full refund at no cost to you, including return shipping.",
+        a: "Contact us within 48 hours of delivery at support@jamcrestllc.com with your order number and photos of the damage. We will arrange a replacement or full refund at no cost to you, including return shipping.",
       },
       {
         q: "Are your products covered if they wear out from normal use?",
@@ -185,7 +185,7 @@ export default function FAQPage() {
             Our support team is here to help.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="mailto:support@edgecraft.com" className="btn-primary">Email Support</a>
+            <a href="mailto:support@jamcrestllc.com" className="btn-primary">Email Support</a>
             <Link href="/shop" className="btn-secondary">Continue Shopping</Link>
           </div>
         </div>

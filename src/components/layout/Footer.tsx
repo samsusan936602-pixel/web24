@@ -44,7 +44,13 @@ export default function Footer() {
             <p className="text-text-secondary text-sm leading-relaxed mb-4">
               Premium maintenance, storage & organization gear for knife and EDC enthusiasts. Preserve what you carry.
             </p>
-
+            <address className="not-italic text-text-secondary text-sm leading-relaxed">
+              <strong className="text-cream">JAM CREST LLC</strong><br />
+              6400 S Fiddlers Green Cir Ste 1900<br />
+              Greenwood Village, CO 80111, USA<br />
+              <a href="mailto:support@jamcrestllc.com" className="hover:text-brass break-words">support@jamcrestllc.com</a><br />
+              <a href="tel:+12035295265" className="hover:text-brass">(203) 529-5265</a>
+            </address>
           </div>
 
           {/* Shop */}
@@ -94,7 +100,7 @@ export default function Footer() {
         <div className="mt-12 pt-8 border-t border-[#3A3A3A] flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="flex flex-col gap-2">
             <p className="text-text-muted text-xs">
-              © {new Date().getFullYear()} EdgeCraft. All rights reserved. A Colorado, USA company.
+              © {new Date().getFullYear()} JAM CREST LLC. All rights reserved. EdgeCraft is operated by JAM CREST LLC.
             </p>
             <div className="flex flex-wrap gap-x-4 gap-y-1">
               {legalLinks.map((link) => (

@@ -43,12 +43,12 @@ export async function generateMetadata({
     title: article.title,
     description: article.description,
     alternates: {
-      canonical: `https://edgecraft.com/learn/${slug}`,
+      canonical: `https://jamcrestllc.com/learn/${slug}`,
     },
     openGraph: {
       title: article.title,
       description: article.description,
-      url: `https://edgecraft.com/learn/${slug}`,
+      url: `https://jamcrestllc.com/learn/${slug}`,
       type: "article",
     },
   };

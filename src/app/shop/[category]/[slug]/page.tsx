@@ -268,7 +268,7 @@ export default function ProductDetailPage() {
               name: product.name,
               description: product.shortDescription,
               image: product.images.map((img) => {
-                if (img.startsWith("/")) return `https://edgecraft.com${img}`;
+                if (img.startsWith("/")) return `https://jamcrestllc.com${img}`;
                 return img;
               }),
               sku: product.id,
